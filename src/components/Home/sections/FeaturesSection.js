@@ -3,8 +3,8 @@ import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { Container, Typography, Box, Grid, ButtonBase } from '@mui/material';
 import { styled } from '@mui/material/styles';
-import image1 from '../stellarbg.JPG';
-import image2 from '../coding-924920_640.jpg';
+import image1 from '../stellarbg.webp';
+import image2 from '../coding-924920_640.webp';
 import image3 from '../people-2.webp';
 
 const FeaturesContainer = styled(Box)(({ theme }) => ({
